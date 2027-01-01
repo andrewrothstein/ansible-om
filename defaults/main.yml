@@ -1,6 +1,6 @@
 ---
 # defaults file for om
-om_ver: 7.14.0
+om_ver: 7.22.5
 om_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -92,3 +92,333 @@ om_checksums:
     linux-arm64: sha256:c5ea37c592785e94fd254b5f1f9c0e50b9b4f7d1a8b8b0822db55444a9d01d82
     # https://github.com/pivotal-cf/om/releases/download/7.14.0/om-windows-amd64-7.14.0.zip
     windows-amd64: sha256:92ac9ce1cce8457ac0f7d9c6904dcaa2d3907b0bc9206a25a8bac5c0a0e0ba94
+  '7.15.0':
+    # https://github.com/pivotal-cf/om/releases/download/7.15.0/om-darwin-amd64-7.15.0.tar.gz
+    darwin-amd64: sha256:5a3959ac5997e1d5b356c160a4cb9681f84f596d9117398c545dcd0718581627
+    # https://github.com/pivotal-cf/om/releases/download/7.15.0/om-darwin-arm64-7.15.0.tar.gz
+    darwin-arm64: sha256:f62417bc6ff206d2b890761f6a6ec86b48edd800ee00bd8fa8607fbec003f376
+    # https://github.com/pivotal-cf/om/releases/download/7.15.0/om-linux-amd64-7.15.0.tar.gz
+    linux-amd64: sha256:ea2180e1e41fe2ec292f9ad327162818864deb711615f7b7886adafcefe799d5
+    # https://github.com/pivotal-cf/om/releases/download/7.15.0/om-linux-arm64-7.15.0.tar.gz
+    linux-arm64: sha256:a7272dbf5bcc1dab5a59bac1e90d433ba039a3ba30b17a33b5d16ecafaf9f11d
+    # https://github.com/pivotal-cf/om/releases/download/7.15.0/om-windows-amd64-7.15.0.zip
+    windows-amd64: sha256:c3518ed2b1c7681cc23dd9463429c80b90fde0744d8c75177e19c0b668f3fa08
+  '7.15.1':
+    # https://github.com/pivotal-cf/om/releases/download/7.15.1/om-darwin-amd64-7.15.1.tar.gz
+    darwin-amd64: sha256:4c315633c023d9f0d06cf6604621324f376e46f006dc0d5af3d687917c8d2065
+    # https://github.com/pivotal-cf/om/releases/download/7.15.1/om-darwin-arm64-7.15.1.tar.gz
+    darwin-arm64: sha256:248fe44657749b911136fe264ab2b7a378bbb91752559688d485f7fd51a31886
+    # https://github.com/pivotal-cf/om/releases/download/7.15.1/om-linux-amd64-7.15.1.tar.gz
+    linux-amd64: sha256:346a470c1929bcf456e90dc4433958668b9a08670269272f17b0a115604d955c
+    # https://github.com/pivotal-cf/om/releases/download/7.15.1/om-linux-arm64-7.15.1.tar.gz
+    linux-arm64: sha256:d5f0e41c805c67d9c1fc1d460d95a5adae254338c7959329e908e7d65252a30c
+    # https://github.com/pivotal-cf/om/releases/download/7.15.1/om-windows-amd64-7.15.1.zip
+    windows-amd64: sha256:a4583e93a5c78c3be8f24d8cb0406daea0225378a08941ead0f14e61a86196b5
+  '7.16.0':
+    # https://github.com/pivotal-cf/om/releases/download/7.16.0/om-darwin-amd64-7.16.0.tar.gz
+    darwin-amd64: sha256:6d1c98c9f7570d2c2350d22e55b46195a13d6cd67cada7922eff7c65d5c01e6e
+    # https://github.com/pivotal-cf/om/releases/download/7.16.0/om-darwin-arm64-7.16.0.tar.gz
+    darwin-arm64: sha256:324f7150f186aab52d944e2754d5f156f3f3e52dbd24deced7e343be92df0a64
+    # https://github.com/pivotal-cf/om/releases/download/7.16.0/om-linux-amd64-7.16.0.tar.gz
+    linux-amd64: sha256:2d256be4c13a33b12fae165e59238faaaaac04de3383c40e4f82e98a44e56f0c
+    # https://github.com/pivotal-cf/om/releases/download/7.16.0/om-linux-arm64-7.16.0.tar.gz
+    linux-arm64: sha256:02ced3eec8a9642edff8b8d0657a7a1a7d6b84f9b40f5ab268c347be4427d943
+    # https://github.com/pivotal-cf/om/releases/download/7.16.0/om-windows-amd64-7.16.0.zip
+    windows-amd64: sha256:49733356b473fb0635be6815963df2206bdfee90f8cd6e212028e2e418b868a8
+  '7.16.1':
+    # https://github.com/pivotal-cf/om/releases/download/7.16.1/om-darwin-amd64-7.16.1.tar.gz
+    darwin-amd64: sha256:65441e0f16fc343fd5935c62a4d5289f6be7e09174cd5e293dcbe785de381c56
+    # https://github.com/pivotal-cf/om/releases/download/7.16.1/om-darwin-arm64-7.16.1.tar.gz
+    darwin-arm64: sha256:08bab18dec76d84bba174e74550b5a4241a325d6917160bc3809865dcd452222
+    # https://github.com/pivotal-cf/om/releases/download/7.16.1/om-linux-amd64-7.16.1.tar.gz
+    linux-amd64: sha256:9fd2400b741e8589a787de284eecaf0d3ce8c099eb16df6b60f755f35dc51ee7
+    # https://github.com/pivotal-cf/om/releases/download/7.16.1/om-linux-arm64-7.16.1.tar.gz
+    linux-arm64: sha256:c4aea8954ffdc2bc9d649310b971afc784ab9fdfb19814251890cc2ae043808e
+    # https://github.com/pivotal-cf/om/releases/download/7.16.1/om-windows-amd64-7.16.1.zip
+    windows-amd64: sha256:c15a253ccf7ee503f40c008282f17e1fdeb7646a287b7d574ed095a0161fdbc5
+  '7.16.2':
+    # https://github.com/pivotal-cf/om/releases/download/7.16.2/om-darwin-amd64-7.16.2.tar.gz
+    darwin-amd64: sha256:7d65b9e137375d556c3ce2b0daa63760ab755de31070ae65b64e988b9583155b
+    # https://github.com/pivotal-cf/om/releases/download/7.16.2/om-darwin-arm64-7.16.2.tar.gz
+    darwin-arm64: sha256:71dcb492a6b264e2969874821d1eefc7f9c97724791dbddc18f2be0d46586e35
+    # https://github.com/pivotal-cf/om/releases/download/7.16.2/om-linux-amd64-7.16.2.tar.gz
+    linux-amd64: sha256:0f346e849fa1e210bffd2a20dff03cdc51b0ab49c203f25c699530bfcc94f22b
+    # https://github.com/pivotal-cf/om/releases/download/7.16.2/om-linux-arm64-7.16.2.tar.gz
+    linux-arm64: sha256:71558daf958cc57a87083423f0db2ea684518becf81baf664386cafee5d1c113
+    # https://github.com/pivotal-cf/om/releases/download/7.16.2/om-windows-amd64-7.16.2.zip
+    windows-amd64: sha256:663d8140eba7b6e035fb3129d661d5f41e9fec66da8738f1d49e6e091d27ae14
+  '7.17.0':
+    # https://github.com/pivotal-cf/om/releases/download/7.17.0/om-darwin-amd64-7.17.0.tar.gz
+    darwin-amd64: sha256:ad2036a789ecbe758b8a22f6029142b63ea84b61c138329db78141126e71c4f6
+    # https://github.com/pivotal-cf/om/releases/download/7.17.0/om-darwin-arm64-7.17.0.tar.gz
+    darwin-arm64: sha256:88d43682fa0a548baa0a36cbbbf6945c0ab911f2f2239ee2439f40f80346f783
+    # https://github.com/pivotal-cf/om/releases/download/7.17.0/om-linux-amd64-7.17.0.tar.gz
+    linux-amd64: sha256:2d754c44e643668d717c28288e4012c36409070eb80031057cc276de0f7b7d8e
+    # https://github.com/pivotal-cf/om/releases/download/7.17.0/om-linux-arm64-7.17.0.tar.gz
+    linux-arm64: sha256:02d7f11f0b71939c791cb86b57ab6f095d8bc966631d247162fee6772572eadb
+    # https://github.com/pivotal-cf/om/releases/download/7.17.0/om-windows-amd64-7.17.0.zip
+    windows-amd64: sha256:2ff464fdd13cba41d97c5fd0afedb97631469741d020e014741305948741adb7
+  '7.18.0':
+    # https://github.com/pivotal-cf/om/releases/download/7.18.0/om-darwin-amd64-7.18.0.tar.gz
+    darwin-amd64: sha256:e78ef55a21a106ec45ae8faea5c34c9e200334a544d852a099597095a58b57b5
+    # https://github.com/pivotal-cf/om/releases/download/7.18.0/om-darwin-arm64-7.18.0.tar.gz
+    darwin-arm64: sha256:df4691ff569f645c7771636798faed19c56076a63815b7748fbaa01bfd554dfe
+    # https://github.com/pivotal-cf/om/releases/download/7.18.0/om-linux-amd64-7.18.0.tar.gz
+    linux-amd64: sha256:65a09dc12414133aa895356b66ade43a2696b3d2f98ec617c97da85a06f756a8
+    # https://github.com/pivotal-cf/om/releases/download/7.18.0/om-linux-arm64-7.18.0.tar.gz
+    linux-arm64: sha256:83d0293f61473e08bf6fcdf6a4f201f854e95df1b78acd77a8d6a80eafa064de
+    # https://github.com/pivotal-cf/om/releases/download/7.18.0/om-windows-amd64-7.18.0.zip
+    windows-amd64: sha256:d2aea8285aeba986f9311e69fc405056d1afe678bfc8c242f1721bf24099fd83
+  '7.18.1':
+    # https://github.com/pivotal-cf/om/releases/download/7.18.1/om-darwin-amd64-7.18.1.tar.gz
+    darwin-amd64: sha256:599546d37657b91ee97ef44ae01f4cf7b7c5b6327b75f44d800a555aa72c4490
+    # https://github.com/pivotal-cf/om/releases/download/7.18.1/om-darwin-arm64-7.18.1.tar.gz
+    darwin-arm64: sha256:9d3431c686673019dcb43d3be978d6aa342d076481946c0c0cdd2ddc2e538917
+    # https://github.com/pivotal-cf/om/releases/download/7.18.1/om-linux-amd64-7.18.1.tar.gz
+    linux-amd64: sha256:dd60ce9fe58aae35eeff8d8be32d0746f44ea67ce6a476ce68510ce2b7d7155c
+    # https://github.com/pivotal-cf/om/releases/download/7.18.1/om-linux-arm64-7.18.1.tar.gz
+    linux-arm64: sha256:8e3c484ecabdafc64b5b6a63230069e7fde79772ac4f78ca06a5083828a3e2a8
+    # https://github.com/pivotal-cf/om/releases/download/7.18.1/om-windows-amd64-7.18.1.zip
+    windows-amd64: sha256:ce19f81dd1bb81063ca70aeadf74b733086078e58d5744c3825fd588d139221d
+  '7.18.2':
+    # https://github.com/pivotal-cf/om/releases/download/7.18.2/om-darwin-amd64-7.18.2.tar.gz
+    darwin-amd64: sha256:a6c0f7383246941e8e42008cb3036c06207611381f1890af8349e3fb269ecab6
+    # https://github.com/pivotal-cf/om/releases/download/7.18.2/om-darwin-arm64-7.18.2.tar.gz
+    darwin-arm64: sha256:375ecc92c5b3ba9f16e9cd5f2e47720d9ba19257c2ac964be6c174e7d312bfd9
+    # https://github.com/pivotal-cf/om/releases/download/7.18.2/om-linux-amd64-7.18.2.tar.gz
+    linux-amd64: sha256:bc9e0ace89f3e3a0a2dc4a0819022b96598ca5c9abe6457681319e12ad464bfa
+    # https://github.com/pivotal-cf/om/releases/download/7.18.2/om-linux-arm64-7.18.2.tar.gz
+    linux-arm64: sha256:34e96ed4c1cb5a4d58c712736f38f684d2452f20b3d55dc3c7eb96f251db4812
+    # https://github.com/pivotal-cf/om/releases/download/7.18.2/om-windows-amd64-7.18.2.zip
+    windows-amd64: sha256:7f1ef0a9af4db4669d8f443813c69a496ab90efa35f1d6c2fc79d67b77896bf4
+  '7.18.3':
+    # https://github.com/pivotal-cf/om/releases/download/7.18.3/om-darwin-amd64-7.18.3.tar.gz
+    darwin-amd64: sha256:a7121ef0be8d7733ef98c5297ab0b6ede951a46ce07dea2c69e3f63bfd00fe31
+    # https://github.com/pivotal-cf/om/releases/download/7.18.3/om-darwin-arm64-7.18.3.tar.gz
+    darwin-arm64: sha256:a3391cdd432b9a2efdc272d93f3989f8ee27b039ddedf58486c8c60b6aa1fef8
+    # https://github.com/pivotal-cf/om/releases/download/7.18.3/om-linux-amd64-7.18.3.tar.gz
+    linux-amd64: sha256:4e92eb1dbf54571286deadfcb7d3275f55a4f0a2e0436fb492a7bdd155c508a6
+    # https://github.com/pivotal-cf/om/releases/download/7.18.3/om-linux-arm64-7.18.3.tar.gz
+    linux-arm64: sha256:c3ac785026672a229e4c9b2e8d18d953a15709f7f268b8b2c8efc14f25f43ba2
+    # https://github.com/pivotal-cf/om/releases/download/7.18.3/om-windows-amd64-7.18.3.zip
+    windows-amd64: sha256:0b0b9fbaccb8f9a9fffdd2563059761d0e8e31b2e9146c04a3d52ce6bbf76a8d
+  '7.18.4':
+    # https://github.com/pivotal-cf/om/releases/download/7.18.4/om-darwin-amd64-7.18.4.tar.gz
+    darwin-amd64: sha256:e5273c295484003c18b87074bb8bcc2a3b360ff2b9720446740427314486fec0
+    # https://github.com/pivotal-cf/om/releases/download/7.18.4/om-darwin-arm64-7.18.4.tar.gz
+    darwin-arm64: sha256:60a7b4f5aec970e070553f00b22504a21c612ce4428934fdb7224661346327eb
+    # https://github.com/pivotal-cf/om/releases/download/7.18.4/om-linux-amd64-7.18.4.tar.gz
+    linux-amd64: sha256:322f66a8ab3ecdf9f5040b8a6c578e6cdf9a575d5471c2377f9ad0cc972be691
+    # https://github.com/pivotal-cf/om/releases/download/7.18.4/om-linux-arm64-7.18.4.tar.gz
+    linux-arm64: sha256:6a0102f524547b378a85d0ebda0153a9984c2fff6e78a3e74401bf0199f0cf78
+    # https://github.com/pivotal-cf/om/releases/download/7.18.4/om-windows-amd64-7.18.4.zip
+    windows-amd64: sha256:2a51accb0c096e7965fc8b57ac737aeb3ba8fc9446113c2edbfc1b06e74fcaaa
+  '7.19.0':
+    # https://github.com/pivotal-cf/om/releases/download/7.19.0/om-darwin-amd64-7.19.0.tar.gz
+    darwin-amd64: sha256:19eee48523dba635c3b45b4265bbe2ecee92f24e849f07785671a5a3529c0dcc
+    # https://github.com/pivotal-cf/om/releases/download/7.19.0/om-darwin-arm64-7.19.0.tar.gz
+    darwin-arm64: sha256:c95911572f17c19f41b996f2fc6dd9fb127bfb872c7533acde4c55e01ab73608
+    # https://github.com/pivotal-cf/om/releases/download/7.19.0/om-linux-amd64-7.19.0.tar.gz
+    linux-amd64: sha256:84d425b51b2845e634730199907239ecb6d38932b54534bedebaaec3f6c91042
+    # https://github.com/pivotal-cf/om/releases/download/7.19.0/om-linux-arm64-7.19.0.tar.gz
+    linux-arm64: sha256:89609a8308347281d43cb9143420387457c267a9714a1cf45e316cf9bae74bd3
+    # https://github.com/pivotal-cf/om/releases/download/7.19.0/om-windows-amd64-7.19.0.zip
+    windows-amd64: sha256:c26462a9cdf0413208c015fef43e602e74825dfa668885c402d1ace916da8749
+  '7.19.1':
+    # https://github.com/pivotal-cf/om/releases/download/7.19.1/om-darwin-amd64-7.19.1.tar.gz
+    darwin-amd64: sha256:0cee5dff2b4c5781dd58787e5f8b05d004daa318cc15145cd186488d389de2a7
+    # https://github.com/pivotal-cf/om/releases/download/7.19.1/om-darwin-arm64-7.19.1.tar.gz
+    darwin-arm64: sha256:d151fa2a237cf52db6e330f4706d0da9844b56bb81cf152cc624433e9b0af912
+    # https://github.com/pivotal-cf/om/releases/download/7.19.1/om-linux-amd64-7.19.1.tar.gz
+    linux-amd64: sha256:622a2677b5f84e6b8583280a78b4b1d4f48779c57c4229e657b743ee43487c96
+    # https://github.com/pivotal-cf/om/releases/download/7.19.1/om-linux-arm64-7.19.1.tar.gz
+    linux-arm64: sha256:6c15272bca9f6ec24bd213ae93d19c42ee0ec93831495d65b9464a14f2c89f97
+    # https://github.com/pivotal-cf/om/releases/download/7.19.1/om-windows-amd64-7.19.1.zip
+    windows-amd64: sha256:cbdbc4d33cb7b23d8c55e62c41196bd019fd144864ebc685e92f52b4a50167a7
+  '7.20.0':
+    # https://github.com/pivotal-cf/om/releases/download/7.20.0/om-darwin-amd64-7.20.0.tar.gz
+    darwin-amd64: sha256:5d494d01e21dd4a302ede0f83b54b1ff351a05609ddd11ccb0237cf2fc2ea9ed
+    # https://github.com/pivotal-cf/om/releases/download/7.20.0/om-darwin-arm64-7.20.0.tar.gz
+    darwin-arm64: sha256:57f69b48d2121815a3ef2d12aa1661d8571d5c17f22fbf78b946c6faa15df65b
+    # https://github.com/pivotal-cf/om/releases/download/7.20.0/om-linux-amd64-7.20.0.tar.gz
+    linux-amd64: sha256:77639eee34bfa6a35022a1f50c58f0d1f936929f6bb143f4cb5ccfcc5e73ab06
+    # https://github.com/pivotal-cf/om/releases/download/7.20.0/om-linux-arm64-7.20.0.tar.gz
+    linux-arm64: sha256:5a97e7afdac0879fd71f7e726ddc36e962ce0036c2cf13c22f76e0f1c03b1cd8
+    # https://github.com/pivotal-cf/om/releases/download/7.20.0/om-windows-amd64-7.20.0.zip
+    windows-amd64: sha256:fffca0ee5b7f17ca54e56e0d48818ac634332e207bcf197b3cef34648f223c8b
+  '7.20.1':
+    # https://github.com/pivotal-cf/om/releases/download/7.20.1/om-darwin-amd64-7.20.1.tar.gz
+    darwin-amd64: sha256:017a3cbd27fc1f13460d08a5ed2738323e97d9709d79cc682bca3cf34cb3da84
+    # https://github.com/pivotal-cf/om/releases/download/7.20.1/om-darwin-arm64-7.20.1.tar.gz
+    darwin-arm64: sha256:b4bf5ebdaf574fd06ff66bc65ab178b97680cf0900a259ba9f4cf93710e5354f
+    # https://github.com/pivotal-cf/om/releases/download/7.20.1/om-linux-amd64-7.20.1.tar.gz
+    linux-amd64: sha256:8312998627909962d72f5d1d3542dcd907a6e0a5cf522913c4f90deb699c1779
+    # https://github.com/pivotal-cf/om/releases/download/7.20.1/om-linux-arm64-7.20.1.tar.gz
+    linux-arm64: sha256:b8439b3bf2591089b7570f30bce033cfa6c33b831e6b6ce9c7f60fe91a36ef3c
+    # https://github.com/pivotal-cf/om/releases/download/7.20.1/om-windows-amd64-7.20.1.zip
+    windows-amd64: sha256:1350583c078d9cd8e20b4181aa811574f0bcf40a9933e596055b0337f45b868f
+  '7.21.0':
+    # https://github.com/pivotal-cf/om/releases/download/7.21.0/om-darwin-amd64-7.21.0.tar.gz
+    darwin-amd64: sha256:0dbe6effe5e46a9f91282492c75edb3b4b035a04231fb203b2c8bf615a0611ea
+    # https://github.com/pivotal-cf/om/releases/download/7.21.0/om-darwin-arm64-7.21.0.tar.gz
+    darwin-arm64: sha256:3adb8757d593a52544fcc0a57596b0aabd6ff5b83d5cc0ad145df8b5fc2f0f3f
+    # https://github.com/pivotal-cf/om/releases/download/7.21.0/om-linux-amd64-7.21.0.tar.gz
+    linux-amd64: sha256:f7606956b83af0b9d8f0cdf2af364094628bfc9ad6d39b55e3048b6b40eb219b
+    # https://github.com/pivotal-cf/om/releases/download/7.21.0/om-linux-arm64-7.21.0.tar.gz
+    linux-arm64: sha256:cc6767bb08de63c014deff8d8ea22116e7180ff8734efbbc415db6260e9ca8a4
+    # https://github.com/pivotal-cf/om/releases/download/7.21.0/om-windows-amd64-7.21.0.zip
+    windows-amd64: sha256:ed6ce44b1dd95189b4ecc546f87ddf9a83d43a068226cbd48e61edcdf6ac6f9d
+  '7.21.1':
+    # https://github.com/pivotal-cf/om/releases/download/7.21.1/om-darwin-amd64-7.21.1.tar.gz
+    darwin-amd64: sha256:470570d45af6fb15ed0924f2763607c34702e0e49d2d33ec06c7ac4b93fc8afe
+    # https://github.com/pivotal-cf/om/releases/download/7.21.1/om-darwin-arm64-7.21.1.tar.gz
+    darwin-arm64: sha256:275dcf2fb1d9454a131f5cd4446899a97e6b9866e9b6b8d33621174aa0ab2ebd
+    # https://github.com/pivotal-cf/om/releases/download/7.21.1/om-linux-amd64-7.21.1.tar.gz
+    linux-amd64: sha256:469ce5700511fabbe3f68f20eb224c089e79a94ae6098d7f67f99eed17a6f21a
+    # https://github.com/pivotal-cf/om/releases/download/7.21.1/om-linux-arm64-7.21.1.tar.gz
+    linux-arm64: sha256:ccb96cc81aa3963918f53ef84af90f381d0385081e2c2968c3e24d9fcbc98052
+    # https://github.com/pivotal-cf/om/releases/download/7.21.1/om-windows-amd64-7.21.1.zip
+    windows-amd64: sha256:ba8e8e8d0dbd052435a375315a00f8e5bfde933a58a43ec010362cc2cce3cab7
+  '7.21.2':
+    # https://github.com/pivotal-cf/om/releases/download/7.21.2/om-darwin-amd64-7.21.2.tar.gz
+    darwin-amd64: sha256:3f58a97758ebe6c7cd8f6f2716163fe3250b845b281dcbda57f21445bbbc5a6c
+    # https://github.com/pivotal-cf/om/releases/download/7.21.2/om-darwin-arm64-7.21.2.tar.gz
+    darwin-arm64: sha256:5f009c9c0db457d585b66e680c8ce24464b0de0967def0436f24f99e002eaa63
+    # https://github.com/pivotal-cf/om/releases/download/7.21.2/om-linux-amd64-7.21.2.tar.gz
+    linux-amd64: sha256:f5ae3a55591f814cf088445a300af00c11e0053114fac1d051adbccb0af15d22
+    # https://github.com/pivotal-cf/om/releases/download/7.21.2/om-linux-arm64-7.21.2.tar.gz
+    linux-arm64: sha256:41f7d472a6ad75e8df8ce362ada76ae1d3d8415a2259c6e80beaabddb52b695a
+    # https://github.com/pivotal-cf/om/releases/download/7.21.2/om-windows-amd64-7.21.2.zip
+    windows-amd64: sha256:75ba8fd8d4e56ed2e0e58b268fbfe1e908f47edcdc907ade42d3a58d14c86812
+  '7.21.3':
+    # https://github.com/pivotal-cf/om/releases/download/7.21.3/om-darwin-amd64-7.21.3.tar.gz
+    darwin-amd64: sha256:e66fb2fbde6465429c379d9a6297b5b0d5c42d132109dd01005a6b0f29c40bea
+    # https://github.com/pivotal-cf/om/releases/download/7.21.3/om-darwin-arm64-7.21.3.tar.gz
+    darwin-arm64: sha256:c774fc85ee34c01bcf3807cedb8b0b7abf893c7f7ac764d70fdd4aee83da139d
+    # https://github.com/pivotal-cf/om/releases/download/7.21.3/om-linux-amd64-7.21.3.tar.gz
+    linux-amd64: sha256:5fc642be82fa7dd125f9a45dc924a0182763fdb1f8d85ade441c81e7d69d3861
+    # https://github.com/pivotal-cf/om/releases/download/7.21.3/om-linux-arm64-7.21.3.tar.gz
+    linux-arm64: sha256:3c26431b6396013cf4b5b3d0341a1dd4f70e9d1b6ab7f14be9e9b46bba98e0cf
+    # https://github.com/pivotal-cf/om/releases/download/7.21.3/om-windows-amd64-7.21.3.zip
+    windows-amd64: sha256:62cfca256994d5fed8b9268830140d5dd4355dfa8ed8134a5ddc8cb54d6ec6e6
+  '7.21.4':
+    # https://github.com/pivotal-cf/om/releases/download/7.21.4/om-darwin-amd64-7.21.4.tar.gz
+    darwin-amd64: sha256:ea6d53a3c914406c433ecedb1d422b10814738151349bb261894c4f629701202
+    # https://github.com/pivotal-cf/om/releases/download/7.21.4/om-darwin-arm64-7.21.4.tar.gz
+    darwin-arm64: sha256:be43ad575c7c9be6507a0a1f5a0ac465fa3761296f0b170c36de796a3b50a112
+    # https://github.com/pivotal-cf/om/releases/download/7.21.4/om-linux-amd64-7.21.4.tar.gz
+    linux-amd64: sha256:e059e806ec75c964e586692c6f0c6547f23e405e98afadc3a90329b1cb0ca99e
+    # https://github.com/pivotal-cf/om/releases/download/7.21.4/om-linux-arm64-7.21.4.tar.gz
+    linux-arm64: sha256:ace2310a0aaa6996741173a52df9c3db1bdff57eec6b0ca308afe24e0c996c22
+    # https://github.com/pivotal-cf/om/releases/download/7.21.4/om-windows-amd64-7.21.4.zip
+    windows-amd64: sha256:411c531308cd6f21aba85b7b679f448d825cf57d37e04c4054637ef8a32d14d7
+  '7.21.5':
+    # https://github.com/pivotal-cf/om/releases/download/7.21.5/om-darwin-amd64-7.21.5.tar.gz
+    darwin-amd64: sha256:74757ae44881ab9d96a1684616ba60ccbb0ab0d027db0744e08d663dbc632bb2
+    # https://github.com/pivotal-cf/om/releases/download/7.21.5/om-darwin-arm64-7.21.5.tar.gz
+    darwin-arm64: sha256:5485564eeadb028d676e8332387e4f90d971e9686764236aa541c2a9c324d1ec
+    # https://github.com/pivotal-cf/om/releases/download/7.21.5/om-linux-amd64-7.21.5.tar.gz
+    linux-amd64: sha256:8718f1be6eaa76e26994f7e8b55a2a19bcbaa0be868135622cc01e8494c8cf7e
+    # https://github.com/pivotal-cf/om/releases/download/7.21.5/om-linux-arm64-7.21.5.tar.gz
+    linux-arm64: sha256:2cdcddd89e63f897397c8a8e35bb1e021ee28ccfec33e9555a6fad3dd96a129d
+    # https://github.com/pivotal-cf/om/releases/download/7.21.5/om-windows-amd64-7.21.5.zip
+    windows-amd64: sha256:03fe87b0c83124d58be770e1643201f6f21689f9c601efd95d7b563824fddf70
+  '7.21.6':
+    # https://github.com/pivotal-cf/om/releases/download/7.21.6/om-darwin-amd64-7.21.6.tar.gz
+    darwin-amd64: sha256:7e9c40c2c36a4abc4f562271cfe6883e68049d7ea5b5cb19f7795adbbe5c5653
+    # https://github.com/pivotal-cf/om/releases/download/7.21.6/om-darwin-arm64-7.21.6.tar.gz
+    darwin-arm64: sha256:b37313aa6b2401e528bc163bc4d5f46f87afc5ff78b74e0e50165f79d4812bf3
+    # https://github.com/pivotal-cf/om/releases/download/7.21.6/om-linux-amd64-7.21.6.tar.gz
+    linux-amd64: sha256:62287db684933113866eabedb53719547c9e26d1c20ab4f27bb329d75d148a16
+    # https://github.com/pivotal-cf/om/releases/download/7.21.6/om-linux-arm64-7.21.6.tar.gz
+    linux-arm64: sha256:e5e6a8c2237636c95f8e88782624148950c745f6158c20c8f17bcaa13547f1a8
+    # https://github.com/pivotal-cf/om/releases/download/7.21.6/om-windows-amd64-7.21.6.zip
+    windows-amd64: sha256:92f15bcbcfc0d15e501dc5c3e1b6b967a0861af643b1a576e94fba526e4ed1be
+  '7.21.7':
+    # https://github.com/pivotal-cf/om/releases/download/7.21.7/om-darwin-amd64-7.21.7.tar.gz
+    darwin-amd64: sha256:6507e8734ecdb7bcacc672c682c05a84337dd05ab738d9ccebe2673a39f13e2c
+    # https://github.com/pivotal-cf/om/releases/download/7.21.7/om-darwin-arm64-7.21.7.tar.gz
+    darwin-arm64: sha256:e3a5653d637b06e79c5705774b67ffaa512918f8201b2c9fa65ae5b2c71ab1a9
+    # https://github.com/pivotal-cf/om/releases/download/7.21.7/om-linux-amd64-7.21.7.tar.gz
+    linux-amd64: sha256:d810d6e33ff86f8c5f45c31a9a54158f5323617eb69d72585d840946bc2e0b13
+    # https://github.com/pivotal-cf/om/releases/download/7.21.7/om-linux-arm64-7.21.7.tar.gz
+    linux-arm64: sha256:743ed1d45d796d06cc2b160c757205a3ea6dd6009ac7a46a243d71890d248792
+    # https://github.com/pivotal-cf/om/releases/download/7.21.7/om-windows-amd64-7.21.7.zip
+    windows-amd64: sha256:8d1f1b4217f1096bee32ffe3be9b812ca858304778869690908eefb887aefa3e
+  '7.21.8':
+    # https://github.com/pivotal-cf/om/releases/download/7.21.8/om-darwin-amd64-7.21.8.tar.gz
+    darwin-amd64: sha256:a98765cf089ead17cea6b098608cb838925f9208eea6e16608a6b2e2d6f45f47
+    # https://github.com/pivotal-cf/om/releases/download/7.21.8/om-darwin-arm64-7.21.8.tar.gz
+    darwin-arm64: sha256:ba9b5b2a990108f030e691ab74301aaf3f68c2b2775f80fbb7f4a6bfcb2008c3
+    # https://github.com/pivotal-cf/om/releases/download/7.21.8/om-linux-amd64-7.21.8.tar.gz
+    linux-amd64: sha256:a46d6b4ce0116afb9ba953e194b6b88bb682d105bca12b796c93a7f55e36952e
+    # https://github.com/pivotal-cf/om/releases/download/7.21.8/om-linux-arm64-7.21.8.tar.gz
+    linux-arm64: sha256:3fa8aed7322266e2423bec31a1edde8355f41d3858042b920e2f48aa88a8f666
+    # https://github.com/pivotal-cf/om/releases/download/7.21.8/om-windows-amd64-7.21.8.zip
+    windows-amd64: sha256:4815130a34a02f46df88ec930f3f6f3da2a1f3bbd84f2726dca5c810680a462b
+  '7.22.0':
+    # https://github.com/pivotal-cf/om/releases/download/7.22.0/om-darwin-amd64-7.22.0.tar.gz
+    darwin-amd64: sha256:2297f7e4f8e0c9b14e90e596d31acbc65cb412184b0f756b976a181c09cd39fb
+    # https://github.com/pivotal-cf/om/releases/download/7.22.0/om-darwin-arm64-7.22.0.tar.gz
+    darwin-arm64: sha256:1be5ed89abe39e13e97ce382b2e23a74c193b224caa3ce84601423d361c9f610
+    # https://github.com/pivotal-cf/om/releases/download/7.22.0/om-linux-amd64-7.22.0.tar.gz
+    linux-amd64: sha256:0dcbd8767fdd78a6fc63879f1d414462882ab331248e44bd4de073653dc39200
+    # https://github.com/pivotal-cf/om/releases/download/7.22.0/om-linux-arm64-7.22.0.tar.gz
+    linux-arm64: sha256:631b46bcd099fe9fab2d9b7e9d8a21b7a5e7cb69adc404f8c079b815b690d945
+    # https://github.com/pivotal-cf/om/releases/download/7.22.0/om-windows-amd64-7.22.0.zip
+    windows-amd64: sha256:f73324844edf4b6ba432451486065aa6d1515634a6bfe3bc7104b46ed7bab648
+  '7.22.1':
+    # https://github.com/pivotal-cf/om/releases/download/7.22.1/om-darwin-amd64-7.22.1.tar.gz
+    darwin-amd64: sha256:ce3a77a692c1d5eb2f8abc7bb7f5177f2c44c08218505eca3a29f96cfb13fa81
+    # https://github.com/pivotal-cf/om/releases/download/7.22.1/om-darwin-arm64-7.22.1.tar.gz
+    darwin-arm64: sha256:cb9c435b713d8e178292283dbedd1fc40e794a964adc64cfaecf73804bdae681
+    # https://github.com/pivotal-cf/om/releases/download/7.22.1/om-linux-amd64-7.22.1.tar.gz
+    linux-amd64: sha256:e32e564b8dbdd1573bf10d73ed030bf9b18fc1036b762a14fda839f1eb083b12
+    # https://github.com/pivotal-cf/om/releases/download/7.22.1/om-linux-arm64-7.22.1.tar.gz
+    linux-arm64: sha256:d7aa25c46af551292667ae23cf68ae6ccd5130a6352e96b58b56ebc71aca27e4
+    # https://github.com/pivotal-cf/om/releases/download/7.22.1/om-windows-amd64-7.22.1.zip
+    windows-amd64: sha256:3a62b29239c5268e7d83cd932ec9f983d5bac9d1d8775e4ce4c3dca5f72ac8c2
+  '7.22.2':
+    # https://github.com/pivotal-cf/om/releases/download/7.22.2/om-darwin-amd64-7.22.2.tar.gz
+    darwin-amd64: sha256:5f2be2aeeee9bd219da4e8cfa6e3738168cf7658169aaf42ae1a70fe7fee67d2
+    # https://github.com/pivotal-cf/om/releases/download/7.22.2/om-darwin-arm64-7.22.2.tar.gz
+    darwin-arm64: sha256:825c4403f00289ab9e7e10c0e11abfe64188f75d73eef91d3bc7b202feeee0e5
+    # https://github.com/pivotal-cf/om/releases/download/7.22.2/om-linux-amd64-7.22.2.tar.gz
+    linux-amd64: sha256:967e6258e80019931a1cd05eb4339c0669c2f1660a3b8c50393164fa78fefb13
+    # https://github.com/pivotal-cf/om/releases/download/7.22.2/om-linux-arm64-7.22.2.tar.gz
+    linux-arm64: sha256:87f528984ce802c4e0a85fc38fa7e6918f8c505b35d09f19fdbc4de8ae038546
+    # https://github.com/pivotal-cf/om/releases/download/7.22.2/om-windows-amd64-7.22.2.zip
+    windows-amd64: sha256:4a477d8c516f7ddb1d8979acc376522c653620bae614b697b58cf3a2772216ec
+  '7.22.3':
+    # https://github.com/pivotal-cf/om/releases/download/7.22.3/om-darwin-amd64-7.22.3.tar.gz
+    darwin-amd64: sha256:7bba253c7d928c33c0d42dbb189ec7f294b24457008fa467a3ed24cdf26efc15
+    # https://github.com/pivotal-cf/om/releases/download/7.22.3/om-darwin-arm64-7.22.3.tar.gz
+    darwin-arm64: sha256:8db82a744b4212ff32db279bc2bc4fb8857f9ee14620e93e5642323c3d0f3984
+    # https://github.com/pivotal-cf/om/releases/download/7.22.3/om-linux-amd64-7.22.3.tar.gz
+    linux-amd64: sha256:04296e4d71b1b77d66fe7b47d85d25ad401d3f49bd97e8b2accb2f66bcbf39c4
+    # https://github.com/pivotal-cf/om/releases/download/7.22.3/om-linux-arm64-7.22.3.tar.gz
+    linux-arm64: sha256:5a6c3e1b843949126db114505cc8835cb8e887022e5ce74a656f996728adc61e
+    # https://github.com/pivotal-cf/om/releases/download/7.22.3/om-windows-amd64-7.22.3.zip
+    windows-amd64: sha256:f4de635c3f88985d030819e3ac94860263402aebd74069f8905ca192f9eaf7fc
+  '7.22.4':
+    # https://github.com/pivotal-cf/om/releases/download/7.22.4/om-darwin-amd64-7.22.4.tar.gz
+    darwin-amd64: sha256:b5d07b0471ccc0c604f3bb9533122cde189e956990d301ba83693dbd3bb02a93
+    # https://github.com/pivotal-cf/om/releases/download/7.22.4/om-darwin-arm64-7.22.4.tar.gz
+    darwin-arm64: sha256:e6b24ba067d762f31f4a4a5194a0689061d0c2df30b4737f81e665d6f66c839d
+    # https://github.com/pivotal-cf/om/releases/download/7.22.4/om-linux-amd64-7.22.4.tar.gz
+    linux-amd64: sha256:547e4d1dc0fb220937e2e4e3f5fb6a7722ababa5de9f93543b74987c080d5534
+    # https://github.com/pivotal-cf/om/releases/download/7.22.4/om-linux-arm64-7.22.4.tar.gz
+    linux-arm64: sha256:828b04ccc73770ab3abb29c54ac44c545156279c5a3bd6d13e624b48d780889e
+    # https://github.com/pivotal-cf/om/releases/download/7.22.4/om-windows-amd64-7.22.4.zip
+    windows-amd64: sha256:a183a00275d0ad51e56dba1259da65e0a5e0cb87b76d611fffd9267569a01a36
+  '7.22.5':
+    # https://github.com/pivotal-cf/om/releases/download/7.22.5/om-darwin-amd64-7.22.5.tar.gz
+    darwin-amd64: sha256:b1a14c616bf6a6f3c784ae2dd086f4cd457e4e0a0b8c89ff93ff56f90648ef3e
+    # https://github.com/pivotal-cf/om/releases/download/7.22.5/om-darwin-arm64-7.22.5.tar.gz
+    darwin-arm64: sha256:9b5bb117c79d5db11c8a2b35b83dbd7664eb9bee9c6ee2348bb46cd63cdad0ef
+    # https://github.com/pivotal-cf/om/releases/download/7.22.5/om-linux-amd64-7.22.5.tar.gz
+    linux-amd64: sha256:27cafa33860c7d169488a4b49b13d0573a34d786c771248620d748566f7a86ff
+    # https://github.com/pivotal-cf/om/releases/download/7.22.5/om-linux-arm64-7.22.5.tar.gz
+    linux-arm64: sha256:e3106940c6f8ab457f58f1e1d433c07ef154f6e9c540c5773b20cb537c260fb6
+    # https://github.com/pivotal-cf/om/releases/download/7.22.5/om-windows-amd64-7.22.5.zip
+    windows-amd64: sha256:3f0a683fde7f4570f9d4e1c218b641d60ed88c9b7d3dfef6248c698d585e85da
