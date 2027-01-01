@@ -1,7 +1,7 @@
 ---
 # vars file for om
-om_os: '{{ ansible_system | lower }}'
-om_arch: '{{ om_arch_map[ansible_architecture] }}'
+om_os: '{{ ansible_facts["system"] | lower }}'
+om_arch: '{{ om_arch_map[ansible_facts["architecture"]] }}'
 om_platform: '{{ om_os }}-{{ om_arch }}'
 # https://github.com/pivotal-cf/om/releases/download/7.8.1/om-linux-arm64-7.8.1.tar.gz
 om_name: om-{{ om_platform }}-{{ om_ver }}
